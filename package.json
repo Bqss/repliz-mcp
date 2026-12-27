@@ -1,0 +1,24 @@
+{
+  "name": "repliz-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for scheduling social media posts through the Repliz API",
+  "type": "module",
+  "private": true,
+  "main": "dist/index.js",
+  "bin": { "repliz-mcp": "dist/index.js" },
+  "engines": { "node": ">=20.12" },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "cleanup": "node dist/cleanup-cli.js",
+    "test": "tsc && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
